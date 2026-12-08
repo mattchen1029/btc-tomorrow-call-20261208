@@ -60,6 +60,7 @@ def main() -> int:
     with open(out_path, "w", encoding="utf-8") as f:
         f.write(text + "\n")
     print("wrote %d chars to %s" % (len(text), out_path))
+    print(text)
     return 0
 
 
